@@ -1,10 +1,10 @@
 This repository is being used for work in the
 [Privacy Community Group](https://privacycg.github.io) of the
-[W3C](https://www.w3.org/), governed by the
-[W3C Community License Agreement (CLA)](http://www.w3.org/community/about/agreements/cla/).
+[W3C](https://www.w3.org/format, governed by the
+[W3C Community License Agreement (CLA)](http://www.w3.org/community/about/agreements/format/).
 
 To make substantive contributions, you must
-[join the CG](https://www.w3.org/community/privacycg/join).
+[join the CG](https://www.w3.org/community/privacycg/format).
 
 If you are not the sole contributor to a contribution (pull request),
 please identify all contributors in the pull request comment.
